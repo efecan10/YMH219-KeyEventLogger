@@ -18,3 +18,7 @@ Uygulama açılarak iki arayüz durumu PNG olarak üretildi. README görüntüle
 ## Kapsam sınırı
 
 Bu rapor mevcut Windows bilgisayarındaki derleme ve işlev kontrollerini kapsar. Farklı fiziksel bilgisayar, gerçek yerel ağ, canlı mikrofon konuşması ve canlı kamera kalitesi ayrıca denenmelidir. README elle kontrol listesi bu denemeleri tarif eder. Testlerin geçmesi bütün donanımlarda aynı sonucu garanti etmez.
+
+## Canlı arayüz kontrolü
+
+Başlat düğmesi ve A tuşu gerçek pencere etkileşimiyle denendi; KeyDown ve KeyUp kayıtları görüldü. Durdur sonrası yeni tuş denemesinde kayıt sayısı değişmedi.
